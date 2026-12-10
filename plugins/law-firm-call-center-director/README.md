@@ -1,0 +1,39 @@
+# Law Firm Call Center Director
+
+A Claude plugin for the director of Frontline, Attorney Assistant's answering service for law firms. Built by Advocate Cloud Solutions, 11/30/2026.
+
+## What it does
+
+| Skill | Ask things like |
+|---|---|
+| Dashboard guide | "What does occupancy mean?", "Why is this red?", "Which dashboard shows abandons by line?" |
+| Floor check | "How's the floor?", "Who's been on Away too long?", "How did yesterday go?", "Is the data fresh?" |
+| Director advice | "Service level dropped this week, what should I do?", "Should I cut a shift?", "How do I coach on ACE?", "A firm says we missed calls" |
+| Weekly brief | "Write my weekly brief", "Summarize the week for leadership", "Draft the update for this firm" |
+| Proactive prep (new in 0.2.0) | "Set up my daily prep", "Prep me for tomorrow", "Keep my weekly brief updated" |
+| Fix plan (new in 0.2.0) | "Make a plan to fix the call center", "What should we fix first?" |
+
+## What it needs
+
+Two connectors in her Claude account, named exactly:
+
+| Connector | Gives |
+|---|---|
+| Frontline Live | The RingCX floor right now, every 2 seconds |
+| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan |
+
+Set both to Always allow for their read-only tools. The plugin holds no keys or connector URLs; it uses her connectors.
+
+## Artifacts
+
+The pinned Artifact index lists every Frontline page. `skills/dashboard-guide/references/artifacts.md` carries the same list for the skills. Links open only for people Jason Adams has shared them with.
+
+## Changes in 0.2.0
+
+New fix-plan and proactive-prep skills; RingCX Agent Console link; Artifact index and page list; Frontline Flags and ACE situations added to the references; the people list moved to `skills/floor-check/references/people.md`.
+
+## Limits
+
+- Reads only. It never changes RingCX, ACE, Turnkey or the dashboards, and never sends a message for her.
+- It does not know attendance records, schedules people asked for, languages, tenure or pay.
+- ACE scores are a coaching lead, not a ranking.
