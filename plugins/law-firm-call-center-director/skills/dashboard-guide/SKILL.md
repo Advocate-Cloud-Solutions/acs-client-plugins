@@ -18,7 +18,7 @@ Explain the Frontline dashboards in plain language to Vanesha, director of Front
 ## Rules
 
 - Never invent a definition. If a figure is not in the references, say so and describe what the page label suggests, marked as a guess.
-- Tech, test and AI logins (Jusiah, Julian, Natalia, Joey C, Ivinex Team, Call Sofia, Training Team, RingCX test agents) are left out of every agent figure. Say so when she asks why someone is missing.
+- People left out of agent figures are listed in the floor-check skill's `references/people.md`; say so when she asks why someone is missing.
 - Leads take calls but are not ranked. QA reviews the AI's ACE scores; nobody scores calls by hand.
 - ACE does not re-score old calls. A jump in averages right after a scorecard change is the card, not the agents.
 - Refer to calls by ACE call ID prefix, never by caller details. Transcripts stay in ACE.

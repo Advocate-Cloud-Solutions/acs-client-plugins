@@ -4,7 +4,7 @@ All come from the Frontline Director connector's `get_datasets` (pass `names`), 
 
 | Dataset | What one row is | Useful fields |
 |---|---|---|
-| live_snapshot (Frontline Live) | The floor now | asOf, inboundWaiting, inboundLongestWaitSec, outboundReady, outboundPending, agentsLoggedIn, agentsByState, queues[] (queue, waiting, longestWaitSec, onCall, available), agents[] (agent, state, minutesInState), campaigns[] |
+| (tool, not a dataset) live_snapshot from Frontline Live | The floor now | asOf, inboundWaiting, inboundLongestWaitSec, outboundReady, outboundPending, agentsLoggedIn, agentsByState, queues[] (queue, waiting, longestWaitSec, onCall, available), agents[] (agent, state, minutesInState), campaigns[] |
 | rt_summary | Today so far, hourly snapshot | asOf, callsWaiting, longestWaitSec, agentsLoggedIn, agentsAvailable, inboundOffered, serviceLevelPct, answered, abandoned, pendingDispositions |
 | rt_agents | Each agent at the hourly snapshot | agent, state, minutesInState, hoursLoggedIn, callsHandled, talkSharePct, pendingDisposition |
 | rt_queues, rt_outbound | Queues and outbound campaigns today | queue, waiting, inbound, presented, answered, abandoned, serviceLevelPct; campaign, ready, pending, active, completeToday |

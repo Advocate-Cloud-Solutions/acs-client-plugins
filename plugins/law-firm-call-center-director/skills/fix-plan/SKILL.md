@@ -9,7 +9,7 @@ Produce one plan Vanesha can adopt, built only from numbers pulled now. One reco
 
 ## Procedure
 
-1. Pull with the floor-check skill's method: team_periods, queue_periods, missed_calls, agent_periods, after_call (7d, 30d, 90d where offered); outcomes and outcome_agents; sc_totals, sc_questions; staffing_meta, shift_summary, util_hourly; firm_rules_audit; data_freshness. Retry a failed call once and name any source that failed. Never present a failed source as fine.
+1. Pull with the floor-check skill's method: team_periods, queue_periods, missed_calls, agent_periods, after_call (7d, 30d, 90d where offered); outcomes and outcome_agents; sc_totals, sc_questions; staffing_meta, the shift_* and util_hourly* datasets; firm_rules_audit; then run the data_freshness tool. Retry a failed call once and name any source that failed. Never present a failed source as fine.
 2. Compare 7 days with 30 and 90. A change of 2 points or less is noise.
 3. List every figure past its limit (see the dashboard-guide metrics). Rank by callers affected, then by how long it has run. Lines, hours and shifts before individual people.
 4. For the top three, find the cause with the director-advice playbook: what the numbers show, what they cannot show (attendance, schedules people asked for, languages, tenure, pay), and the one fact she must confirm.

@@ -21,9 +21,9 @@ These are common inbound call center rules of thumb, not standards. Frontline's 
 | Situation | Look at | Usual cause | First moves |
 |---|---|---|---|
 | Service level down, occupancy low | missed_calls, team_periods, live agents by state | Agents logged in but not ready (Away, break, Working) at the peak | Stagger lunches off the peak; leads clear long Away stretches live; check the hour-by-day grid for the gap |
-| Service level down, occupancy high | shift_summary, util_hourly | Too few agents at the peak | Move start times toward the peak before adding headcount |
+| Service level down, occupancy high | the shift_* and util_hourly* datasets | Too few agents at the peak | Move start times toward the peak before adding headcount |
 | Many hang-ups within 2 seconds | missed_calls quickHangups | Caller hang-ups before a ring, menu or routing issues | Report it apart; check the RingCX menu and routing, not the agents |
-| Callers give up after waiting with an agent Available | missed_calls withFree | Routing or an agent not taking calls | Check queue membership in RingCX; leads watch the live view |
+| Callers give up after waiting with an agent Available | missed_calls give-ups where an agent was free (check the row keys) | Routing or an agent not taking calls | Check queue membership in RingCX; leads watch the live view |
 | Occupancy under 40% for weeks | team_periods 30d, staffing_meta | More staff than calls | Use the staffing plan's cut-after-reschedule list as a starting point; reschedule before cutting |
 | Away or break over the limit | agent_periods, lead view | Habit, unclear policy, or a real need | Share the policy, coach privately with the numbers, then escalate a repeat |
 | High no-disposition rate | outcome_agents noDispositionPct | Agents skipping the disposition | Coach first; the scorecard fails a wrong disposition, and reports break without them |

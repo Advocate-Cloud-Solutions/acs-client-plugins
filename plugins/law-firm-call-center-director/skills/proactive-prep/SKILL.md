@@ -23,7 +23,7 @@ Work ahead for Vanesha so she opens Claude to find the work already prepared. Ev
 | Morning floor prep | Weekdays, 7:30 am | Data freshness, yesterday against 7 and 30 days, anything past its limit, the day's meetings with one prep line each | A short note |
 | Meeting prep | The evening before each leadership or law-firm meeting, 5:00 pm | The relevant numbers (that firm's line only for a firm meeting), open issues, three questions to ask, what to avoid saying | A one-page prep |
 | Weekly brief draft | Mondays, 7:00 am | Runs the weekly-brief skill and saves the draft for her to edit | A draft document |
-| Plan refresh | Fridays, 3:00 pm | Updates her saved fix plan: what moved, what is late, what changed in the numbers | The plan, with changes marked |
+| Plan refresh | Fridays, 3:00 pm | Drafts an updated copy of her saved fix plan with what moved, what is late and what changed; she replaces the original herself unless she tells it to update in place | A draft copy |
 | Pulse Check prep | Last Thursday of the month, 8:00 am | Month figures, wins, misses, the three decisions she needs from leadership | A draft |
 | Calendar review | Fridays, 3:30 pm | Her week by meeting type against the prior four weeks, with one suggestion | A short note |
 
