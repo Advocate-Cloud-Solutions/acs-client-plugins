@@ -5,7 +5,7 @@ description: Sets up and runs the director's proactive routine - reads her calen
 
 # Proactive prep
 
-Work ahead for Vanesha so she opens Claude to find the work already prepared. Everything is read-only and drafted; she decides what is sent or saved.
+Work ahead for the director so she opens Claude to find the work already prepared. Everything is read-only and drafted; she decides what is sent or saved.
 
 ## Before anything: what she has
 
@@ -29,6 +29,19 @@ Work ahead for Vanesha so she opens Claude to find the work already prepared. Ev
 
 3. For each task she switches on, write the task prompt in full, naming the skills it uses and ending with: "Read only. Draft only. Do not send, reply, post or change anything. If a source fails or is stale, say so at the top."
 4. Confirm before creating: show the final list with days and times in 12-hour Central and wait for her yes.
+
+## Her recurring meetings and documents
+
+Read her actual schedule from the calendar; these are the meeting types the routine is built for. Names of people stay out of saved files.
+
+| Meeting or document | Prep |
+|---|---|
+| Weekly Pulse Check with leadership | Deck figures and a speaking brief (use weekly-brief, then meeting-prep) |
+| Weekly leadership L10 | One-page brief |
+| Leads meetings | Floor figures by line, Away and wrap-up outliers as coaching leads, decisions needed |
+| Account management check-in | Per-firm line figures (that firm only), open firm issues |
+| Morning check-in | Overnight and yesterday, anything past a limit |
+| Forecasts and her saved documents (firm guides, scripts, disposition list, forecasts, coaching template) | Draft updates only, listed on request; she edits and saves them herself |
 
 ## Running a prep (any time)
 

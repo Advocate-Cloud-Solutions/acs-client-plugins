@@ -4,10 +4,10 @@ Every page is listed in the **Artifact index** (pinned in her project; the older
 
 | Page | For | Open it when | Data |
 |---|---|---|---|
-| Director view | Vanesha | Daily: how the last 7 days went against the last 30, who performed, who gave up waiting, which lines are slipping | Nightly from RingCX, Turnkey and ACE; live strip every 2 seconds |
+| Director view | the director | Daily: how the last 7 days went against the last 30, who performed, who gave up waiting, which lines are slipping | Nightly from RingCX, Turnkey and ACE; live strip every 2 seconds |
 | Lead view | Team leads | Running the floor now: who is not ready and past the limit, queues with callers, pending dispositions, yesterday's agents and queues, firm rules lookup | Live every 2 seconds; hourly snapshot; nightly |
 | QA view | QA team | ACE scores since the 10/29/2026 card change, questions missed most, firm results, firm rules | Nightly from ACE exports and Turnkey |
-| Frontline Call Center | Vanesha, deep dive | Everything: needs attention, right now, yesterday, 90 and 30 days, ACE scores, one agent's card, retainers, firm rules, staffing plan, definitions | Hourly and nightly jobs push data into the page; live strip needs the Frontline Live connector |
+| Frontline Call Center | the director, deep dive | Everything: needs attention, right now, yesterday, 90 and 30 days, ACE scores, one agent's card, retainers, firm rules, staffing plan, definitions | Hourly and nightly jobs push data into the page; live strip needs the Frontline Live connector |
 | Agent Console (RingCX) | Leads and supervisors | Watching the floor live and handling calls: sign in at https://engage.ringcentral.com with RingCX credentials; people with both Agent and Admin rights choose the Agent tile | RingCX live |
 | Pulse Check, November 2026 | Monthly review | The month: minutes with nobody free, long waits, callers who gave up, each person's month, lines | Fixed data for 11/01 to 11/28 |
 | Staffing Plan | Planning | Headcount against call volume (the 09/2026 analysis) | Fixed |

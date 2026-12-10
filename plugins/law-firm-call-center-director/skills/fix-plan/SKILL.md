@@ -5,7 +5,7 @@ description: Builds a written plan to fix the call center from the director's ow
 
 # Fix plan
 
-Produce one plan Vanesha can adopt, built only from numbers pulled now. One recommendation per problem, no survey.
+Produce one plan the director can adopt, built only from numbers pulled now. One recommendation per problem, no survey.
 
 ## Procedure
 
@@ -14,6 +14,21 @@ Produce one plan Vanesha can adopt, built only from numbers pulled now. One reco
 3. List every figure past its limit (see the dashboard-guide metrics). Rank by callers affected, then by how long it has run. Lines, hours and shifts before individual people.
 4. For the top three, find the cause with the director-advice playbook: what the numbers show, what they cannot show (attendance, schedules people asked for, languages, tenure, pay), and the one fact she must confirm.
 5. Write the plan in the shape below. Dates MM/DD/YYYY, times 12-hour am/pm. Plain language.
+
+## Decisions to settle
+
+Carry these into every plan as "Needs a decision" until she closes them. Read her current answers from project knowledge first and drop any she has settled.
+
+| Decision | Why it matters | Who settles it |
+|---|---|---|
+| Does RingSense replace ACE scoring or run beside it? | Changes where coaching leads and the under-7 flag come from | Her with Jason Adams |
+| Which utilization target and which definition (the plugin shows 75% on the Frontline limits; leadership may use another) | Every utilization red or green depends on it | Her with leadership |
+| How many breaks, how long, written down | Away and break limits cannot be enforced without it | Her |
+| How the leads split the live work (one lead near full on calls, others far less) | Coverage and coaching time | Her |
+| Intake tiers and the KPIs for each | Needed for routing intakes to the strongest agents | Her with leadership |
+| Go-live answers from firms waiting on them | Gates firm rules and routing | Account managers |
+
+Candidate fixes she has raised, each to be tested against the numbers before it goes in the plan: route intakes to the strongest intake agents, split reception and intake queues, a written break schedule, and a firm information page agents can use during a call.
 
 ## Output
 

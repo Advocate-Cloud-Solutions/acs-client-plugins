@@ -11,6 +11,7 @@ A Claude plugin for the director of Frontline, Attorney Assistant's answering se
 | Director advice | "Service level dropped this week, what should I do?", "Should I cut a shift?", "How do I coach on ACE?", "A firm says we missed calls" |
 | Weekly brief | "Write my weekly brief", "Summarize the week for leadership", "Draft the update for this firm" |
 | Proactive prep (new in 0.2.0) | "Set up my daily prep", "Prep me for tomorrow", "Keep my weekly brief updated" |
+| Meeting prep (new in 0.3.0) | "Prep my Pulse Check", "L10 brief", "Leads meeting prep" |
 | Fix plan (new in 0.2.0) | "Make a plan to fix the call center", "What should we fix first?" |
 
 ## What it needs
@@ -24,9 +25,17 @@ Two connectors in her Claude account, named exactly:
 
 Set both to Always allow for their read-only tools. The plugin holds no keys or connector URLs; it uses her connectors.
 
+## Project knowledge
+
+The plugin keeps no staff names or goals. Put these in the project knowledge: a "Frontline people list" (tech, test and AI logins, QA, leads), the current goals including the credits goal, and her answers to the open decisions in the fix-plan skill.
+
 ## Artifacts
 
 The pinned Artifact index lists every Frontline page. `skills/dashboard-guide/references/artifacts.md` carries the same list for the skills. Links open only for people Jason Adams has shared them with.
+
+## Changes in 0.3.0
+
+New meeting-prep skill; her recurring meetings in proactive-prep; open decisions in fix-plan; known alert and data gaps in the dashboard guide; staff names removed from the plugin.
 
 ## Changes in 0.2.0
 

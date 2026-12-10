@@ -8,6 +8,7 @@ Times are Central unless a page says Eastern (RingCX stores call times in Easter
 |---|---|---|---|
 | Service level / answered within 30 seconds | Calls that reached a queue and were answered within 30 seconds, over calls that reached a queue; hang-ups count as fails | 80% or more | RingCX, nightly |
 | Without 2-second hang-ups | The same with callers who hung up within 2 seconds left out (they hung up before anyone could answer) | 80% or more | RingCX |
+| Callers lost before a queue | Callers who leave a firm's phone menu before reaching any queue. They are in no queue figure, so service level can look fine while callers are lost | Not measured by the queue figures; ask Jason Adams for the menu-loss view | RingCX call detail |
 | Callers who hung up | Abandons; split into within 2 seconds and after waiting | Abandon rate 5% or less | RingCX |
 | Speed of answer | Average wait before an agent answered | Lower is better | RingCX |
 | Handle time | Talk, hold and wrap-up per handled call | Compare to the team; no fixed limit | RingCX |
@@ -70,3 +71,14 @@ Posted to the supervisors' Slack channel by the RingSense AI QA. They are alerts
 | Slow to Ready | An agent stays out of Ready for 5 minutes after a call | Wrap-up and Away coaching |
 
 Thresholds are the settings of 12/08/2026; if a figure here disagrees with what Slack shows, say the setting may have changed and ask her to confirm.
+
+## Known gaps in the alerts and data (as of 12/09/2026)
+
+| Gap | What it means for her |
+|---|---|
+| No alert yet for Away over the limit, callers waiting past a limit, or missed calls | Ask for them with an owner per alert; until then the floor-check skill is the only place these show |
+| Nightly job can leave multi-day break, lunch and Away blank | Say so at the top of any Away or break answer and use the hourly snapshot or the lead view instead |
+| Wrap-up is available only in aggregate | Per-agent wrap-up comes from the after_call dataset; per-call wrap-up is not available |
+| Team leads cannot see the live supervisor view | Open question: who needs access; ask Jason Adams |
+| Meeting notes do not reach the plugin | Paste notes into the chat or save them in project knowledge; the plugin cannot read meeting recordings |
+| Credits (the monthly credit goal) are not in the Frontline datasets | She gives the month's credit count; the plugin compares it with the goal in project knowledge |

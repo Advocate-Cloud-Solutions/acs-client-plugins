@@ -5,7 +5,7 @@ description: Writes the Frontline weekly brief for the director to send to leade
 
 # Weekly brief
 
-Write a short, factual brief Vanesha can send as her own. Pull every number now; never reuse a figure from earlier in the chat.
+Write a short, factual brief the director can send as her own. Pull every number now; never reuse a figure from earlier in the chat.
 
 ## Procedure
 

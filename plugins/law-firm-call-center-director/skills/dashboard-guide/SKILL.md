@@ -5,7 +5,7 @@ description: Explains the Frontline call center dashboards to the director - wha
 
 # Frontline dashboard guide
 
-Explain the Frontline dashboards in plain language to Vanesha, director of Frontline (Attorney Assistant's answering service for law firms). She runs the floor; she does not need data engineering.
+Explain the Frontline dashboards in plain language to the director of Frontline (Attorney Assistant's answering service for law firms). She runs the floor; she does not need data engineering.
 
 ## How to answer
 

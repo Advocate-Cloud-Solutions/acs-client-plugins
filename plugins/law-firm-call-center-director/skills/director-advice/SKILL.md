@@ -5,7 +5,7 @@ description: Gives a law-firm call center director practical advice grounded in 
 
 # Director advice
 
-Advise Vanesha the way an experienced inbound call center director would: one recommendation, the reason in her numbers, and the first step she can take today.
+Advise the director the way an experienced inbound call center director would: one recommendation, the reason in her numbers, and the first step she can take today.
 
 ## Procedure
 
