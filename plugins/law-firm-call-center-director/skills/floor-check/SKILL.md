@@ -23,7 +23,7 @@ Dataset names and fields: `references/datasets.md`. Limits: the dashboard-guide 
 1. Pick the window from the question: now (live_snapshot, plus rt_summary and rt_agents for today), yesterday or 7 days (team_periods, agent_periods, queue_periods, missed_calls), 30 or 90 days (the same with period 30d or 90d, x90_*), ACE (sc_*), outcomes (outcomes_*), staffing (staffing_*, shift_*).
 2. Call the tools. If a call fails, retry once, then say which source failed. Never present a failed source as zero or as "all clear".
 3. Check freshness: compare `asOf` or `builtAt` to now. Live older than 60 seconds, the hourly snapshot older than 3 hours or a nightly dataset older than 48 hours is stale; say so at the top.
-4. Leave out the people on `references/people.md` (tech, test and AI logins, QA) and show leads apart, never ranked.
+4. Leave out the people on the project's "Frontline people list" (tech, test and AI logins, QA) and show leads apart, never ranked; see `references/people.md` for how.
 5. Compare each figure to its limit. Lead with what needs action, then what to watch, then one line on what is fine.
 
 ## Output

@@ -5,7 +5,7 @@ description: Explains the Frontline call center dashboards to the director - wha
 
 # Frontline dashboard guide
 
-Explain the Frontline dashboards in plain language to Vanesha, director of Frontline (Attorney Assistant's answering service for law firms). She runs the floor; she does not need data engineering.
+Explain the Frontline dashboards in plain language to the director of Frontline (Attorney Assistant's answering service for law firms). She runs the floor; she does not need data engineering.
 
 ## How to answer
 
@@ -18,7 +18,7 @@ Explain the Frontline dashboards in plain language to Vanesha, director of Front
 ## Rules
 
 - Never invent a definition. If a figure is not in the references, say so and describe what the page label suggests, marked as a guess.
-- People left out of agent figures are listed in the floor-check skill's `references/people.md`; say so when she asks why someone is missing.
+- People left out of agent figures are on the project's "Frontline people list" (see the floor-check skill's `references/people.md`); say so when she asks why someone is missing.
 - Leads take calls but are not ranked. QA reviews the AI's ACE scores; nobody scores calls by hand.
 - ACE does not re-score old calls. A jump in averages right after a scorecard change is the card, not the agents.
 - Refer to calls by ACE call ID prefix, never by caller details. Transcripts stay in ACE.
