@@ -1,0 +1,15 @@
+{
+  "name": "acs-client-plugins",
+  "description": "Claude plugins from Advocate Cloud Solutions for client teams",
+  "owner": { "name": "Advocate Cloud Solutions" },
+  "plugins": [
+    {
+      "name": "law-firm-call-center-director",
+      "source": "./plugins/law-firm-call-center-director",
+      "description": "For the director of a law-firm answering service: dashboard guide, floor check, advice, weekly brief, fix plan and proactive prep from Frontline's live data",
+      "version": "0.2.0",
+      "category": "operations",
+      "keywords": ["call center", "law firm intake", "RingCX", "ACE", "Frontline"]
+    }
+  ]
+}
