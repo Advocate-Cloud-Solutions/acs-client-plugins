@@ -24,7 +24,7 @@ Carry these into every plan as "Needs a decision" until she closes them. Read he
 | Does RingSense replace ACE scoring or run beside it? | Changes where coaching leads and the under-7 flag come from | Her with Jason Adams |
 | Which utilization target and which definition (the plugin shows 75% on the Frontline limits; leadership may use another) | Every utilization red or green depends on it | Her with leadership |
 | How many breaks, how long, written down | Away and break limits cannot be enforced without it | Her |
-| How the leads split the live work (one lead near full on calls, others far less) | Coverage and coaching time | Her |
+| How the leads split the live work (uneven call load between leads) | Coverage and coaching time | Her |
 | Intake tiers and the KPIs for each | Needed for routing intakes to the strongest agents | Her with leadership |
 | Go-live answers from firms waiting on them | Gates firm rules and routing | Account managers |
 

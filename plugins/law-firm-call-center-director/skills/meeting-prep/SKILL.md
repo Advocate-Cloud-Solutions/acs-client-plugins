@@ -20,7 +20,7 @@ Draft the materials for each recurring meeting from numbers pulled now. Drafts o
 |---|---|
 | Pulse Check | Deck figures table (service level, hang-ups, occupancy, Away and break per day worked, wrap-up, ACE average by era, outcomes, credits against goal) with 7d and 30d, then a speaking brief: headline, three points, one ask, one risk |
 | L10 | One page: scorecard against the Frontline limits, what is off track and why, issues to discuss ranked by callers affected, decisions needed |
-| Leads meeting | Floor by line and hour, outliers on Away and wrap-up as coaching leads (agent figures only inside the lead audience, never ranked), what each lead should do this week |
+| Leads meeting | Floor by line (queue_periods) and by hour (util_hourly*, today's snapshot), outliers on Away and wrap-up as coaching leads (agent figures only inside the lead audience, never ranked), what each lead should do this week |
 | Account management check-in | One block per firm: its line figures, open issues, what was promised and when |
 | Morning check-in | Yesterday against 7 and 30 days, anything past a limit, today's staffing, one action |
 

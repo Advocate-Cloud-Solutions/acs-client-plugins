@@ -78,7 +78,7 @@ Thresholds are the settings of 12/08/2026; if a figure here disagrees with what 
 |---|---|
 | No alert yet for Away over the limit, callers waiting past a limit, or missed calls | Ask for them with an owner per alert; until then the floor-check skill is the only place these show |
 | Nightly job can leave multi-day break, lunch and Away blank | Say so at the top of any Away or break answer and use the hourly snapshot or the lead view instead |
-| Wrap-up is available only in aggregate | Per-agent wrap-up comes from the after_call dataset; per-call wrap-up is not available |
+| Per-call wrap-up is not available | Per-agent averages come from agent_periods (wrapSecPerCall) and after_call; per-call wrap-up is not in the datasets |
 | Team leads cannot see the live supervisor view | Open question: who needs access; ask Jason Adams |
 | Meeting notes do not reach the plugin | Paste notes into the chat or save them in project knowledge; the plugin cannot read meeting recordings |
 | Credits (the monthly credit goal) are not in the Frontline datasets | She gives the month's credit count; the plugin compares it with the goal in project knowledge |

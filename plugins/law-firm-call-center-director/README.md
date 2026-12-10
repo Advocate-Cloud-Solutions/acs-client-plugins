@@ -27,7 +27,7 @@ Set both to Always allow for their read-only tools. The plugin holds no keys or 
 
 ## Project knowledge
 
-The plugin keeps no staff names or goals. Put these in the project knowledge: a "Frontline people list" (tech, test and AI logins, QA, leads), the current goals including the credits goal, and her answers to the open decisions in the fix-plan skill.
+The plugin keeps no staff names or goals. Put these in the project knowledge: meeting notes she wants kept, a "Frontline people list" (tech, test and AI logins, QA, leads), the current goals including the credits goal, and her answers to the open decisions in the fix-plan skill.
 
 ## Artifacts
 
