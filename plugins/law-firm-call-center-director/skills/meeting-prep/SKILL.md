@@ -27,7 +27,7 @@ Draft the materials for each recurring meeting from numbers pulled now. Drafts o
 ## Rules
 
 - Credits: the figure is not in the Frontline datasets. Ask her for the month's count; compare it with the goal in project knowledge and say where the number came from.
-- Never include caller details or transcripts; refer to calls by ACE call ID prefix.
+- Never include caller details or transcript text; refer to calls by ACE call ID prefix.
 - ACE scores are a coaching lead. Compare only calls scored after the last card or tracker change.
 - Say plainly when data is stale or a source failed. Never present a failed source as fine.
 - Draft only: do not send, post or change anything.

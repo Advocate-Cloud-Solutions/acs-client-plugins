@@ -44,6 +44,6 @@ For a period question, add a second table of the headline figures against the pr
 
 If she wants to watch the floor live or have a lead step in, point her to the RingCX Agent Console (https://engage.ringcentral.com) after the numbers.
 
-Keep names to agents and queues. Never quote caller names, numbers or transcript text. Refer to a call by its ACE call ID prefix.
+Keep names to agents and queues. Never quote caller names, numbers or transcript text. Refer to a call by its ACE call ID prefix. To review what was said on one call, use the call-review skill.
 
 When a figure looks wrong (for example occupancy over 100%, or a queue with answered greater than offered), say it looks wrong and leave it out of the advice rather than reasoning from it.

@@ -1,7 +1,7 @@
 {
   "name": "law-firm-call-center-director",
-  "version": "0.3.0",
-  "description": "For the director of a law-firm answering service (Frontline): explains every Frontline dashboard, reads the floor live from the Frontline connectors, gives staffing, coaching and service-level advice, and writes the weekly brief.",
+  "version": "0.4.0",
+  "description": "For the director of a law-firm answering service (Frontline): explains every Frontline dashboard, reads the floor live from the Frontline connectors, reviews single calls from their transcripts, gives staffing, coaching and service-level advice, and writes the weekly brief.",
   "author": { "name": "Advocate Cloud Solutions" },
   "keywords": ["call center", "law firm intake", "RingCX", "ACE", "staffing", "Frontline"]
 }
