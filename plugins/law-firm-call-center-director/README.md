@@ -22,7 +22,7 @@ Two connectors in her Claude account, named exactly:
 | Connector | Gives |
 |---|---|
 | Frontline Live | The RingCX floor right now, every 2 seconds |
-| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan, and one call's transcript on request (`call_transcript`, used by call-review) |
+| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan, one call's transcript on request (`call_transcript`) and one agent's calls in a window (`find_calls`), both used by call-review |
 
 Set both to Always allow for their read-only tools. The plugin holds no keys or connector URLs; it uses her connectors.
 
@@ -33,6 +33,10 @@ The plugin keeps no staff names or goals. Put these in the project knowledge: me
 ## Artifacts
 
 The pinned Artifact index lists every Frontline page. `skills/dashboard-guide/references/artifacts.md` carries the same list for the skills. Links open only for people Jason Adams has shared them with.
+
+## Changes in 0.5.0
+
+Call-review can now find the call itself: it asks the Frontline Director connector's `find_calls` tool for an agent's calls in a time window. Needs the frontline-data `find_calls` update to be live; until then it asks her for the segment id.
 
 ## Changes in 0.4.0
 
