@@ -10,7 +10,9 @@ Review one call at a time, from its transcript, for coaching and QA. The transcr
 ## Procedure
 
 1. Get the call's RingSense record id (the RingCX segment id) from her or from an ACE call. Ask for it if she gave only a prefix or a caller detail: the tool needs the full id.
-2. Call the Frontline Director connector's `call_transcript` tool with that id. Retry once on `error`.
+2. Call the Frontline Director connector's `call_transcript` tool with that id.
+   - Tool missing from the connector: the connector update is not live yet. Say so and stop; do not ask her to paste a transcript and do not rebuild the call from other data.
+   - `error`: retry once. If it fails again, say the transcript could not be read; do not guess its content.
    - `not_ready`: the call may be under about 5 minutes old, still processing, or the id is wrong. Say which are possible; do not guess.
    - `denied`: the connector's RingCentral user lacks RingSense access. Tell her to ask Jason Adams. Do not work around it.
    - `truncated` true: say only the first lines were read.
@@ -18,16 +20,16 @@ Review one call at a time, from its transcript, for coaching and QA. The transcr
 4. Check the call in this order:
    1. Was the disposition right (inbound intakes: a wrong disposition fails the call)?
    2. Did the agent ask every question the firm's rules require, and record the answers?
-   3. Opening, tone, pace, dead air, interruptions, hold and transfer handling.
+   3. Opening, wording, pace, dead air, interruptions, hold and transfer handling.
    4. Did the agent end with the next step stated clearly?
-5. Cite lines by number and time (L012 at 01:42), never long quotes. One short phrase per point at most.
+5. Cite lines by number and time (L012 at 01:42). Quote only the agent's own words, a short phrase per point at most; never quote the caller.
 
 ## Output
 
 ```
 Call <first 8 characters of the id> - <queue/firm if known>, <agent>, <MM/DD/YYYY>
 
-Verdict lead: <one sentence: pass, coach, or escalate to QA, and the main reason>
+Coaching lead: <one sentence: coach, no coaching needed, or flag for QA, and the main reason>
 
 | # | Finding | Lines | Fix to coach |
 

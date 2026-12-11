@@ -22,7 +22,7 @@ Two connectors in her Claude account, named exactly:
 | Connector | Gives |
 |---|---|
 | Frontline Live | The RingCX floor right now, every 2 seconds |
-| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan |
+| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan, and one call's transcript on request (`call_transcript`, used by call-review) |
 
 Set both to Always allow for their read-only tools. The plugin holds no keys or connector URLs; it uses her connectors.
 
