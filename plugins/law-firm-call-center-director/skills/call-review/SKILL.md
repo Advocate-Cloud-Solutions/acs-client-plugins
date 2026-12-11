@@ -9,7 +9,7 @@ Review one call at a time, from its transcript, for coaching and QA. The transcr
 
 ## Procedure
 
-1. Get the call's RingSense record id (the RingCX segment id) from her or from an ACE call. Ask for it if she gave only a prefix or a caller detail: the tool needs the full id.
+1. Get the call's RingSense record id (the RingCX segment id). If she has it, use it. If she names an agent and a time, call the Frontline Director connector's `find_calls` tool (agent name, start time in Central like 2026-12-11 09:00, hours 1 to 3, one window at a time) and let her pick the call from the rows (time, length, queue, disposition; only rows with a transcript can be reviewed). If `find_calls` is missing from the connector, the update is not live yet: ask her for the segment id. If it returns `rate_limited`, say to try again in a minute. If she gave only an ACE call ID prefix or a caller detail, ask for the agent and the time instead. Never ask for caller names or numbers.
 2. Call the Frontline Director connector's `call_transcript` tool with that id.
    - Tool missing from the connector: the connector update is not live yet. Say so and stop; do not ask her to paste a transcript and do not rebuild the call from other data.
    - `error`: retry once. If it fails again, say the transcript could not be read; do not guess its content.
