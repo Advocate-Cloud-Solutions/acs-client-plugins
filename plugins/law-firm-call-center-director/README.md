@@ -12,7 +12,7 @@ A Claude plugin for the director of Frontline, Attorney Assistant's answering se
 | Weekly brief | "Write my weekly brief", "Summarize the week for leadership", "Draft the update for this firm" |
 | Proactive prep (new in 0.2.0) | "Set up my daily prep", "Prep me for tomorrow", "Keep my weekly brief updated" |
 | Meeting prep (new in 0.3.0) | "Prep my Pulse Check", "L10 brief", "Leads meeting prep" |
-| Call review (new in 0.4.0) | "Review call abc12345", "What went wrong on this call?", "Coach her on this call" |
+| Call review (new in 0.4.0; call lists and pages in 0.6.0) | "Review call abc12345", "What went wrong on this call?", "Coach her on this call" |
 | Fix plan (new in 0.2.0) | "Make a plan to fix the call center", "What should we fix first?" |
 
 ## What it needs
@@ -22,7 +22,7 @@ Two connectors in her Claude account, named exactly:
 | Connector | Gives |
 |---|---|
 | Frontline Live | The RingCX floor right now, every 2 seconds |
-| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan, one call's transcript on request (`call_transcript`) and one agent's calls in a window (`find_calls`), both used by call-review |
+| Frontline Director | Hourly and nightly Frontline figures, ACE scores, outcomes, firm rules and the staffing plan, one call's transcript on request (`call_transcript`) and calls in a window by agent or client (`find_calls`), both used by call-review |
 
 Set both to Always allow for their read-only tools. The plugin holds no keys or connector URLs; it uses her connectors.
 
@@ -33,6 +33,10 @@ The plugin keeps no staff names or goals. Put these in the project knowledge: me
 ## Artifacts
 
 The pinned Artifact index lists every Frontline page. `skills/dashboard-guide/references/artifacts.md` carries the same list for the skills. Links open only for people Jason Adams has shared them with.
+
+## Changes in 0.6.0
+
+Call-review lists calls by agent, client firm or both (`find_calls` now takes a client), and builds two pages automatically on first use in a conversation: a call list and a single-call review, light mode, ACS look, no caller details (`skills/call-review/references/artifacts.md`). Needs the frontline-data by-client update to be live; until then, listing works by agent only.
 
 ## Changes in 0.5.0
 
