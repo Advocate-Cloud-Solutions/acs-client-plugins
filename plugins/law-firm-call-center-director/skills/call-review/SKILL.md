@@ -1,6 +1,6 @@
 ---
 name: call-review
-description: Reviews one call from its transcript for coaching and QA - what the agent did well, what to fix, against the firm's intake rules and the ACE scorecard. Use for "review this call", "listen to call abc123", "why did this call score low", "coach this agent on this call", "what happened on this call", or "check this call against the firm rules".
+description: Reviews one call from its transcript for coaching and QA - what the agent did well, what to fix, against the firm's intake rules and the ACE scorecard. Use for "review this call", "listen to call abc123", "coach this agent on this call", "what happened on this call", or "check this call against the firm rules".
 ---
 
 # Call review
@@ -15,14 +15,14 @@ Review one call at a time, from its transcript, for coaching and QA. The transcr
    - `error`: retry once. If it fails again, say the transcript could not be read; do not guess its content.
    - `not_ready`: the call may be under about 5 minutes old, still processing, or the id is wrong. Say which are possible; do not guess.
    - `denied`: the connector's RingCentral user lacks RingSense access. Tell her to ask Jason Adams. Do not work around it.
-   - `truncated` true: say only the first lines were read.
+   - `truncated` true: say only the first lines were read, and mark the ending (step 4.4) and anything later as not checked.
 3. Pull context with the floor-check method only if she asks about the agent or queue: `outcomes`, `outcome_agents`, `sc_questions`, and the firm's row in `firm_rules`.
 4. Check the call in this order:
    1. Was the disposition right (inbound intakes: a wrong disposition fails the call)?
    2. Did the agent ask every question the firm's rules require, and record the answers?
    3. Opening, wording, pace, dead air, interruptions, hold and transfer handling.
    4. Did the agent end with the next step stated clearly?
-5. Cite lines by number and time (L012 at 01:42). Quote only the agent's own words, a short phrase per point at most; never quote the caller.
+5. Cite lines by number and time (L012 at 01:42) and describe what happened in your own words. Never quote the transcript, agent or caller.
 
 ## Output
 
@@ -43,6 +43,7 @@ Needs a person: <anything the transcript cannot show: tone, a wrong disposition 
 - The transcript holds caller details. Never repeat caller names, phone numbers, addresses, dates of birth or case facts. Say "the caller gave their number" instead.
 - Do not save, export, paste into a document or send the transcript or its text to anyone. Findings by line number only. Refer to the call by the first 8 characters of its id.
 - Agent names may appear in findings; caller names never do.
+- You cannot see one call's ACE score (`sc_questions` holds totals across calls). For say so and give likely causes from the transcript only.
 - QA reviews the AI scores and decides pass or fail; this is a coaching read, a lead for QA, not a score. Never produce a numeric score.
 - One call is not a pattern. Say so when she asks "does she always do this"; offer the agent's figures from `agent_periods` / `outcome_agents` instead.
 - People decisions (discipline, pay, firing) are hers; give evidence, not the verdict.

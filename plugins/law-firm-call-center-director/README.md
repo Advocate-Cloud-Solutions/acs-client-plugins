@@ -12,7 +12,7 @@ A Claude plugin for the director of Frontline, Attorney Assistant's answering se
 | Weekly brief | "Write my weekly brief", "Summarize the week for leadership", "Draft the update for this firm" |
 | Proactive prep (new in 0.2.0) | "Set up my daily prep", "Prep me for tomorrow", "Keep my weekly brief updated" |
 | Meeting prep (new in 0.3.0) | "Prep my Pulse Check", "L10 brief", "Leads meeting prep" |
-| Call review (new in 0.4.0) | "Review call <id>", "Why did this call score low?", "Coach her on this call" |
+| Call review (new in 0.4.0) | "Review call abc12345", "What went wrong on this call?", "Coach her on this call" |
 | Fix plan (new in 0.2.0) | "Make a plan to fix the call center", "What should we fix first?" |
 
 ## What it needs
