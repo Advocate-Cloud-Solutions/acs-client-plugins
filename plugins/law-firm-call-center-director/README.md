@@ -12,6 +12,7 @@ A Claude plugin for the director of Frontline, Attorney Assistant's answering se
 | Weekly brief | "Write my weekly brief", "Summarize the week for leadership", "Draft the update for this firm" |
 | Proactive prep (new in 0.2.0) | "Set up my daily prep", "Prep me for tomorrow", "Keep my weekly brief updated" |
 | Meeting prep (new in 0.3.0) | "Prep my Pulse Check", "L10 brief", "Leads meeting prep" |
+| Call review (new in 0.4.0) | "Review call <id>", "Why did this call score low?", "Coach her on this call" |
 | Fix plan (new in 0.2.0) | "Make a plan to fix the call center", "What should we fix first?" |
 
 ## What it needs
@@ -33,6 +34,10 @@ The plugin keeps no staff names or goals. Put these in the project knowledge: me
 
 The pinned Artifact index lists every Frontline page. `skills/dashboard-guide/references/artifacts.md` carries the same list for the skills. Links open only for people Jason Adams has shared them with.
 
+## Changes in 0.4.0
+
+New call-review skill: reads one call's transcript through the Frontline Director connector's `call_transcript` tool (fetched on demand, never stored) and gives coaching findings by line number. Requires the Frontline Director connector update (frontline-data) to be live; until then the skill reports the tool is missing.
+
 ## Changes in 0.3.0
 
 New meeting-prep skill; her recurring meetings in proactive-prep; open decisions in fix-plan; known alert and data gaps in the dashboard guide; staff names removed from the plugin.
@@ -44,5 +49,6 @@ New fix-plan and proactive-prep skills; RingCX Agent Console link; Artifact inde
 ## Limits
 
 - Reads only. It never changes RingCX, ACE, Turnkey or the dashboards, and never sends a message for her.
+- Call transcripts are read only through call-review, one call at a time; they are never saved or quoted, and caller details are never repeated.
 - It does not know attendance records, schedules people asked for, languages, tenure or pay.
 - ACE scores are a coaching lead, not a ranking.

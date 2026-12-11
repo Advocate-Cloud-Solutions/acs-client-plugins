@@ -21,7 +21,7 @@ Explain the Frontline dashboards in plain language to the director of Frontline 
 - People left out of agent figures are on the project's "Frontline people list" (see the floor-check skill's `references/people.md`); say so when she asks why someone is missing.
 - Leads take calls but are not ranked. QA reviews the AI's ACE scores; nobody scores calls by hand.
 - ACE does not re-score old calls. A jump in averages right after a scorecard change is the card, not the agents.
-- Refer to calls by ACE call ID prefix, never by caller details. Transcripts stay in ACE.
+- Refer to calls by ACE call ID prefix, never by caller details. To read a call's transcript, use the call-review skill; never quote transcript text.
 - When the dashboards cannot answer a question (attendance, pay, schedules people asked for, languages), say that the data does not cover it.
 
 ## References
