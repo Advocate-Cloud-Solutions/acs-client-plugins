@@ -4,8 +4,9 @@ Two pages, built as Claude Artifacts (one self-contained HTML file each, light m
 
 ## What may go on a page
 
-Allowed: agent names, queue or client names, times, lengths, dispositions, line numbers and times of lines, findings in your own words, coaching points, counts.
-Never: caller names, phone numbers, addresses, dates of birth, case facts, transcript text or quotes, the full segment id on a printed or shared page (show the first 8 characters; keep the full id in a `data-segment` attribute so she can copy it from the row's Copy button), a numeric score, or a pass/fail verdict.
+Allowed: the full segment id, kept hidden in a `data-segment` attribute and used only by the Copy button (it travels with a shared page; it is not caller information and reading the transcript still needs the connector), agent names, queue or client names, times, lengths, dispositions, line numbers and times of lines, findings in your own words, coaching points, counts.
+
+Never: caller names, phone numbers, addresses, dates of birth, case facts, transcript text or quotes, the full segment id shown as text (show the first 8 characters), a numeric score, or a pass/fail verdict.
 
 ## Look (ACS brand, light mode)
 
@@ -26,7 +27,7 @@ Title "Call list". Subhead: filter used (agent and/or client), window (date, sta
 
 One table row per call from `find_calls`: time, agent, client (queue), length (m:ss), result, disposition, a "Transcript" badge (green when `has_transcript`, silver when not), the first 8 characters of the segment id, and a Copy button for the full id. Rows with a transcript get a line under the table: "Ask Claude: review call <first 8 characters> by <agent>". If `truncated`, a notice that only the newest 50 are shown and she should narrow the window or add the agent. If the call list is for a client and no agent was given, add a count per agent above the table.
 
-Footer note: only calls an agent answered are listed.
+Footer note: only calls an agent handled are listed.
 
 ## Page 2: single-call review
 
